@@ -4,7 +4,6 @@ export { validateStepMiddleware as validateStep };
 import authMiddleware from './auth.middleware.js';
 export { authMiddleware }
 
-
 import { validateRequest } from '../middlewares/validate.middleware.js';
 export { validateRequest };
 
